@@ -1,0 +1,33 @@
+{
+  "name": "olimp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "prepare:runtime": "node scripts/copy-python.mjs && node scripts/copy-clang.mjs",
+    "dev": "npm run prepare:runtime && vite --host 127.0.0.1 --port 3000",
+    "build": "npm run prepare:runtime && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 3000",
+    "import:codeforces": "python3 scripts/import_codeforces.py",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@codemirror/lang-cpp": "6.0.3",
+    "@codemirror/lang-python": "6.2.1",
+    "@codemirror/language": "6.13.1",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.44.2",
+    "@fontsource-variable/manrope": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@lezer/highlight": "1.2.5",
+    "@live-codes/clang-wasm": "0.3.0",
+    "codemirror": "6.0.2",
+    "pyodide": "0.29.3"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}
