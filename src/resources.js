@@ -50,7 +50,7 @@ export const readingGroups = [
       {
         id: 'laaksonen', title: 'Competitive Programmer’s Handbook', source: 'Антти Лааксонен · CSES', kind: 'Книга (PDF)', language: 'Английский',
         access: 'Авторский PDF бесплатно',
-        reading: ['Открыть книгу на CSES (PDF)', 'https://cses.fi/book/book.pdf'],
+        reading: ['Страница книги на CSES: PDF и исходники', 'https://cses.fi/book/index.php'],
         extra: ['Русское издание у «ДМК Пресс» (платное)', 'https://www.dmkpress.com/catalog/computer/programming/978-5-97060-644-5/'],
         advice: 'Начни с главы 2 «Time complexity»; позже открой 7 «Dynamic programming» и 12 «Graph traversal». Примеры на C++, идеи подходят и для Python. Русская книга «Олимпиадное программирование» — перевод расширенной книги автора, а не этого PDF; номера глав могут отличаться. Покупка не нужна для курса.',
         practice: { python: ['pointers', '017'], cpp: ['cpp-pointers', '017'] },
